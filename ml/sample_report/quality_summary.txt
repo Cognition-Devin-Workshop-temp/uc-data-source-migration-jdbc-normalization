@@ -1,0 +1,30 @@
+======================================================================
+DATA QUALITY SCORING REPORT — SUMMARY
+======================================================================
+Total records scored: 20
+  Borrowers: 5
+  Loans:     5
+  Payments:  10
+
+Risk Distribution:
+  CRITICAL: 1
+  HIGH:     5
+  MEDIUM:   0
+  LOW:      14
+
+Anomalies detected: 1 / 20
+
+Top 10 highest-risk records:
+----------------------------------------------------------------------
+  [CRITICAL] borrower   B-10005              score=  0.00  completeness=0.89  format=1.00  range=1.00  cross=1.00
+  [HIGH    ] payment    PMT-2025110003       score= 25.22  completeness=1.00  format=1.00  range=1.00  cross=0.67
+  [HIGH    ] payment    PMT-2025120001       score= 25.22  completeness=1.00  format=1.00  range=1.00  cross=0.67
+  [HIGH    ] payment    PMT-2025110001       score= 25.22  completeness=1.00  format=1.00  range=1.00  cross=0.67
+  [HIGH    ] borrower   B-10003              score= 40.30  completeness=0.95  format=1.00  range=1.00  cross=1.00
+  [HIGH    ] borrower   B-10002              score= 40.30  completeness=0.95  format=1.00  range=1.00  cross=1.00
+  [LOW     ] borrower   B-10004              score=100.00  completeness=1.00  format=1.00  range=1.00  cross=1.00
+  [LOW     ] borrower   B-10001              score=100.00  completeness=1.00  format=1.00  range=1.00  cross=1.00
+  [LOW     ] loan       LN-2018-00089        score=100.00  completeness=1.00  format=1.00  range=1.00  cross=1.00
+  [LOW     ] loan       LN-2020-00398        score=100.00  completeness=1.00  format=1.00  range=1.00  cross=1.00
+
+======================================================================
